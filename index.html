@@ -1,107 +1,185 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Avengers: 5-Minute Catch-Up Before Doomsday</title>
-<meta name="description" content="A simple, unofficial fan guide to the MCU story, heroes, villains and connections before Avengers: Doomsday.">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#070b18;color:#eef2ff;line-height:1.55}
-a{color:#8ecbff}.wrap{max-width:1120px;margin:auto;padding:20px}
-.hero{padding:56px 22px;border-radius:28px;background:radial-gradient(700px 320px at 20% 0,#7c2d12,transparent),radial-gradient(700px 360px at 90% 10%,#1d4ed8,transparent),linear-gradient(135deg,#111827,#1e1b4b);border:1px solid #ffffff22;text-align:center}
-.hero h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.02;margin:.2em 0;text-transform:uppercase;letter-spacing:.02em}
-.hero p{max-width:760px;margin:auto;color:#dbeafe;font-size:1.08rem}.pill{display:inline-block;padding:6px 12px;border:1px solid #facc15;color:#fde68a;border-radius:999px;font-weight:700;letter-spacing:.08em;font-size:.8rem}
-section{margin:34px 0}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 14px}h3{margin:.2em 0}
-.card,.panel{background:#111827;border:1px solid #ffffff1f;border-radius:20px;padding:20px;box-shadow:0 12px 30px #0006}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.phase{border-top:5px solid #f59e0b}.phase:nth-child(2){border-color:#38bdf8}.phase:nth-child(3){border-color:#a78bfa}.phase:nth-child(4){border-color:#ef4444}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}button{cursor:pointer;border:1px solid #ffffff33;background:#1f2937;color:white;padding:10px 16px;border-radius:999px;font-weight:700}button.active{background:#dc2626;border-color:#dc2626}
-.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:2rem;font-weight:900;color:white;margin-bottom:12px;border:3px solid #ffffff55}
-.badge{display:inline-block;font-size:.72rem;font-weight:900;letter-spacing:.07em;padding:4px 9px;border-radius:999px;text-transform:uppercase}.good{background:#14532d;color:#bbf7d0}.bad{background:#7f1d1d;color:#fecaca}.anti{background:#713f12;color:#fde68a}.team{background:#1e3a8a;color:#bfdbfe}
-.meta{color:#cbd5e1;font-size:.94rem}.status{color:#fde68a;font-weight:700}.hide{display:none!important}
-.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.node{position:relative}.node:before{content:"↔";position:absolute;right:16px;top:12px;color:#facc15;font-size:1.4rem}
-ol,ul{padding-left:1.25rem}.glossary dt{font-weight:900;color:#fde68a;margin-top:12px}.glossary dd{margin:2px 0 0;color:#dbeafe}
-footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px solid #dc2626;background:#450a0a}
-@media(max-width:640px){.wrap{padding:12px}.hero{padding:38px 16px}.card,.panel{padding:16px}}
-</style></head><body><main class="wrap">
-<header class="hero"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute Catch-Up<br>Before Doomsday</h1>
-<p>Never watched Marvel, or forgot everything after <b>Endgame</b>? Start here. Simple story, who is good, who is bad, who is connected to whom — and why Doctor Doom is the next big problem.</p>
-<p><b>Avengers: Doomsday</b> is the next Avengers film, scheduled for <b>December 2026</b>.</p></header>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Doomsday Ready: the unofficial Avengers: Doomsday catch-up guide</title>
+<meta name="description" content="An unofficial, spoiler-safe ready reckoner for Avengers: Doomsday: a 5-minute brief, ranked watch paths, who's where, the plot threads that matter and a readiness quiz.">
+<meta name="theme-color" content="#0b0f14">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Doomsday Ready: the Avengers: Doomsday catch-up guide">
+<meta property="og:description" content="Spoiler-safe and unofficial: what to watch, who's where and what you must know before Avengers: Doomsday.">
+<meta property="og:image" content="https://avengers-doomsday-catchup.vercel.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/data.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</head>
+<body data-spoilers="off">
+<a class="skip" href="#main">Skip to content</a>
 
-<section><h2>⏱️ The whole story in 60 seconds</h2><div class="panel">
-<p><b>1. Heroes assemble.</b> Billionaire inventor Tony Stark / Iron Man, super-soldier Steve Rogers / Captain America, god Thor, scientist Hulk, spy Black Widow and archer Hawkeye form the Avengers to protect Earth.</p>
-<p><b>2. Thanos wins — then loses.</b> Alien warlord Thanos collects six Infinity Stones and snaps away half of all life. Five years later the Avengers undo it, but Tony Stark and Natasha Romanoff die saving everyone. Steve Rogers grows old and passes his shield to Sam Wilson.</p>
-<p><b>3. The universe breaks open.</b> Time travel, magic and experiments crack reality into a <b>multiverse</b>: many parallel universes, each with different versions (“variants”) of people.</p>
-<p><b>4. New teams, no clear leader.</b> Younger heroes, spies and former villains form new teams while old heroes are scattered, retired or dead.</p>
-<p><b>5. Doom is coming.</b> The next threat is Victor von Doom / Doctor Doom — a genius ruler and sorcerer from another universe. The Fantastic Four and X-Men are entering the main story, so worlds are about to collide.</p>
-</div></section>
+<header class="topbar" id="top">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Doomsday Ready, back to top">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>
+      <span>Doomsday <b>Ready</b></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#brief">Brief</a>
+      <a href="#watch">Watch plan</a>
+      <a href="#who">Who's where</a>
+      <a href="#threads">Threads</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#glossary">Glossary</a>
+    </nav>
+    <label class="switch" title="Show recaps and statuses from released films">
+      <input type="checkbox" id="spoilerToggle">
+      <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+      <span class="switch-label">Spoilers <span class="state" id="spoilerState">off</span></span>
+    </label>
+  </div>
+</header>
 
-<section><h2>🗺️ Timeline: four chapters</h2><div class="timeline">
-<article class="card phase"><h3>1. Infinity Saga</h3><p class="meta"><b>Iron Man → Avengers: Endgame</b></p><p>Heroes are introduced, team up, fight Loki, Ultron and finally Thanos. The Infinity Stones are the prize.</p></article>
-<article class="card phase"><h3>2. Endgame turning point</h3><p class="meta"><b>The old era ends</b></p><p>Thanos is defeated. Iron Man and Black Widow die. Captain America retires. Earth is saved, but the Avengers as one family are gone.</p></article>
-<article class="card phase"><h3>3. Multiverse Saga</h3><p class="meta"><b>Loki, WandaVision, No Way Home, Doctor Strange 2, Ant-Man 3, Deadpool &amp; Wolverine…</b></p><p>Parallel universes, variants, the TVA time-police, Kang the Conqueror, and incursions — universes crashing into each other.</p></article>
-<article class="card phase"><h3>4. Doomsday setup</h3><p class="meta"><b>Fantastic Four + Thunderbolts* / New Avengers → Doomsday</b></p><p>The Fantastic Four arrive from another Earth. A government-backed “New Avengers” team forms. Doom steps into the centre.</p></article>
-</div></section>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Unofficial fan guide · spoiler-safe by default</p>
+        <h1 id="hero-title">Be <span class="hl">Doomsday ready</span> in five minutes, or in one weekend.</h1>
+        <p class="lede">Everything you need before <b>Avengers: Doomsday</b>: the story so far, a ranked watch list with progress tracking, who stands where, and the threads the film picks up. Nothing here comes from the film itself.</p>
+        <div class="cta">
+          <a class="btn primary" href="#brief">Read the 5-minute brief</a>
+          <a class="btn" href="#watch">Build my watch plan</a>
+        </div>
+        <ul class="release" id="releaseList" aria-label="Release dates"></ul>
+      </div>
+      <aside class="hero-card" aria-label="Your progress">
+        <div class="ring" id="ring" role="img" aria-label="Must-watch progress">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"/>
+          </svg>
+          <div class="ring-text"><b id="ringPct">0%</b><span>of must-watch</span></div>
+        </div>
+        <p class="ready-line" id="readyLine">Tick titles as you watch them. Progress stays on this device.</p>
+        <div class="facts">
+          <div><span>Villain</span><b>Doctor Doom</b></div>
+          <div><span>Directors</span><b>The Russo brothers</b></div>
+          <div><span>Universes</span><b>Three</b></div>
+          <div><span>Next</span><b id="nextFilm">Secret Wars</b></div>
+        </div>
+      </aside>
+    </div>
+  </section>
 
-<section><h2>🦸 Character cards</h2><p class="meta">Tap a filter. Avatars are original emoji/initial icons — no Marvel photos used.</p>
-<div class="filters"><button class="active" data-filter="all">All</button><button data-filter="good">🟢 Good</button><button data-filter="bad">🔴 Bad</button><button data-filter="anti">🟡 Antihero / complicated</button><button data-filter="team">🔵 Teams &amp; families</button></div>
-<div class="grid" id="cards"></div></section>
+  <section id="brief" class="block" aria-labelledby="brief-title">
+    <div class="block-head">
+      <p class="kicker">01 · Five minutes</p>
+      <h2 id="brief-title">The whole story so far</h2>
+      <p class="sub">No watching required. If you read only this, you can follow the film.</p>
+    </div>
+    <ol class="brief" id="briefList"></ol>
+    <div class="must-know">
+      <h3>If you remember one paragraph</h3>
+      <p>The original Avengers saved the universe and then broke apart. Reality has split into many universes that are now colliding. Sam Wilson is Captain America and wants the Avengers back, while a government team is already using the name. The Fantastic Four and the X-Men come from other universes. Doctor Doom, played by the actor who was Iron Man, wants control of all of it.</p>
+    </div>
+    <p class="synopsis" id="synopsis"></p>
+  </section>
 
-<section><h2>👹 The villains, simply</h2><div class="grid">
-<article class="card"><div class="avatar" style="background:#6d28d9">🟣</div><span class="badge bad">Bad • Done</span><h3>Thanos</h3><p>Believed the universe had too many people. Used the Infinity Stones to erase half of life. Defeated and killed in Endgame.</p><p class="status">Status: Dead. His damage still shapes everyone.</p></article>
-<article class="card"><div class="avatar" style="background:#065f46">⏳</div><span class="badge bad">Bad • Sidelined</span><h3>Kang the Conqueror</h3><p>A time-travelling conqueror with many variants. Built up as the multiverse villain, then Marvel pivoted away from Kang as the main threat.</p><p class="status">Status: Sidelined; variants may still matter.</p></article>
-<article class="card"><div class="avatar" style="background:#14532d">🎭</div><span class="badge bad">Bad • Incoming</span><h3>Doctor Doom</h3><p>Victor von Doom: brilliant scientist, sorcerer and ruler of Latveria. He thinks only he can save reality — by controlling it.</p><p class="status">Status: Main Doomsday threat. Played by Robert Downey Jr. — yes, the former Iron Man actor, now as the villain.</p></article>
-</div></section>
+  <section id="watch" class="block" aria-labelledby="watch-title">
+    <div class="block-head">
+      <p class="kicker">02 · Watch plan</p>
+      <h2 id="watch-title">Pick a path, tick as you go</h2>
+      <p class="sub">Ranked by how much each title matters for Doomsday. Runtimes are approximate.</p>
+    </div>
 
-<section><h2>🕸️ Interconnectivity map: who connects to whom?</h2><div class="map">
-<article class="card node"><h3>Stark legacy</h3><p>Tony Stark is gone, but his tech, money and choices live on through Spider-Man, War Machine, Pepper, Morgan — and now the shock of RDJ returning as Doom.</p></article>
-<article class="card node"><h3>Multiverse incursions</h3><p>Doctor Strange, Loki, Spider-Man, Ant-Man and the TVA all touched parallel worlds. When two universes collide, one or both can die. That is the danger Doom exploits.</p></article>
-<article class="card node"><h3>Fantastic Four</h3><p>Reed Richards, Sue Storm, Johnny Storm and Ben Grimm come from another Earth. Reed is Doom’s great rival — brains vs brains.</p></article>
-<article class="card node"><h3>X-Men</h3><p>Professor X, Magneto and mutants come from a separate film universe now merging in. Old friends/enemies, huge power, another world at risk.</p></article>
-<article class="card node"><h3>New Avengers / Thunderbolts</h3><p>Bucky, Yelena, Red Guardian, Ghost, U.S. Agent and Sentry were sold to the public as the “New Avengers”. Sam Wilson’s real Avengers may not agree.</p></article>
-<article class="card node"><h3>Young Avengers (forming)</h3><p>Kate Bishop, Ms. Marvel, Cassie Lang, America Chavez, Billy/Tommy and others are the next generation being quietly assembled.</p></article>
-</div></section>
+    <div class="paths" role="radiogroup" aria-label="Watch path" id="paths"></div>
 
-<section><h2>🎬 Minimum watch list</h2><div class="panel"><p>If you only watch a few before Doomsday:</p><ol>
-<li><b>The Avengers</b> — meet the original team.</li><li><b>Avengers: Infinity War + Endgame</b> — Thanos, the Snap, the ending.</li>
-<li><b>Loki</b> (series) — multiverse and TVA in the clearest form.</li><li><b>Spider-Man: No Way Home</b> — variants and broken reality, emotionally.</li>
-<li><b>Doctor Strange in the Multiverse of Madness</b> — incursions and Scarlet Witch.</li>
-<li><b>The Fantastic Four: First Steps</b> — Reed, family, Doom setup.</li><li><b>Thunderbolts*</b> — Yelena, Bucky, Sentry and the New Avengers.</li>
-</ol><p class="meta">Nice extras: Captain America: Civil War, Black Panther: Wakanda Forever, Deadpool &amp; Wolverine.</p></div></section>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Order">
+        <button type="button" class="seg-btn is-on" data-order="release" aria-pressed="true">Release order</button>
+        <button type="button" class="seg-btn" data-order="story" aria-pressed="false">Story order</button>
+      </div>
+      <div class="chips" role="group" aria-label="Type">
+        <button type="button" class="chip is-on" data-kind="film" aria-pressed="true">Films</button>
+        <button type="button" class="chip is-on" data-kind="series" aria-pressed="true">Series</button>
+        <button type="button" class="chip is-on" data-kind="bonus" aria-pressed="true">Older X-Men films</button>
+      </div>
+      <label class="search"><span class="sr">Search titles</span>
+        <input type="search" id="search" placeholder="Search titles or characters" autocomplete="off">
+      </label>
+      <label class="check-inline"><input type="checkbox" id="hideWatched"> Hide watched</label>
+    </div>
 
-<section><h2>📖 Glossary in plain English</h2><div class="panel"><dl class="glossary">
-<dt>Multiverse</dt><dd>Many parallel universes existing side by side, each slightly or wildly different.</dd>
-<dt>Variant</dt><dd>Another version of the same person from a different universe/timeline.</dd>
-<dt>Incursion</dt><dd>Two universes colliding. If not stopped, one or both are destroyed.</dd>
-<dt>TVA</dt><dd>Time Variance Authority — bureaucrats/police who once pruned timelines to protect one “sacred” timeline. Loki now watches over the multiverse.</dd>
-<dt>Snap / Blip</dt><dd>Thanos erased half of life (Snap); heroes brought them back five years later (Blip).</dd>
-<dt>Latveria</dt><dd>Doctor Doom’s small European country, which he rules absolutely.</dd>
-</dl></div></section>
+    <div class="summary" id="summary" aria-live="polite"></div>
+    <ol class="titles" id="titles"></ol>
+    <p class="empty hidden" id="emptyTitles">Nothing matches. Try another path or clear the search.</p>
 
-<section><div class="panel callout"><h2>✅ You are ready if you remember this</h2><p><b>Old Avengers saved the universe and broke apart. Reality split into many universes. New teams are arguing over who leads. The Fantastic Four and X-Men are arriving from other worlds. Doctor Doom — played by the man who was Iron Man — wants control of it all.</b></p></div></section>
-<footer>Unofficial fan guide for education/discussion. Not affiliated with Marvel, Disney or Sony. Character names belong to their respective owners. No copyrighted images are used; avatars are emoji/initials. Story summary accurate in broad terms to the MCU as of Dec 2026; unreleased-film details may change.</footer>
+    <div class="watch-actions">
+      <button type="button" class="btn" id="shareProgress">Share my progress</button>
+      <button type="button" class="btn ghost" id="printList">Print checklist</button>
+      <button type="button" class="btn ghost danger" id="resetProgress">Reset progress</button>
+    </div>
+    <p class="note">Story order after Endgame is approximate. The older X-Men films were made outside Marvel Studios; they are listed because their cast returns.</p>
+  </section>
+
+  <section id="who" class="block" aria-labelledby="who-title">
+    <div class="block-head">
+      <p class="kicker">03 · Who's where</p>
+      <h2 id="who-title">Where everyone stands going in</h2>
+      <p class="sub">Turn spoilers on to see each character's current status. A ring marks the publicly announced Doomsday cast.</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="Universe" id="worldChips"></div>
+      <label class="check-inline"><input type="checkbox" id="castOnly"> Announced cast only</label>
+    </div>
+    <div class="people" id="people"></div>
+  </section>
+
+  <section id="threads" class="block" aria-labelledby="threads-title">
+    <div class="block-head">
+      <p class="kicker">04 · Threads</p>
+      <h2 id="threads-title">The threads Doomsday picks up</h2>
+      <p class="sub">Each thread names where it was set up, so you can watch just those titles.</p>
+    </div>
+    <div class="threads" id="threadList"></div>
+  </section>
+
+  <section id="quiz" class="block" aria-labelledby="quiz-title">
+    <div class="block-head">
+      <p class="kicker">05 · Ready check</p>
+      <h2 id="quiz-title">Are you ready?</h2>
+      <p class="sub">Seven quick questions. The answers spoil released films, not Doomsday.</p>
+    </div>
+    <form class="quiz" id="quizForm"></form>
+    <div class="quiz-result hidden" id="quizResult" aria-live="polite"></div>
+  </section>
+
+  <section id="glossary" class="block" aria-labelledby="glossary-title">
+    <div class="block-head">
+      <p class="kicker">06 · Plain English</p>
+      <h2 id="glossary-title">Glossary</h2>
+    </div>
+    <dl class="glossary" id="glossaryList"></dl>
+  </section>
 </main>
-<script>
-const C=[
-["Iron Man / Tony Stark","good","🦾","#b91c1c","Genius billionaire who built powered armour and founded the Avengers era. Sacrificed himself to defeat Thanos.","Dead (Endgame)","Mentor to Spider-Man; RDJ now returns as Doom."],
-["Captain America / Steve Rogers","good","🛡️","#1d4ed8","WWII super-soldier, frozen for decades, moral centre of the Avengers.","Retired / old age","Passed shield to Sam Wilson; Bucky is his oldest friend."],
-["Thor","good","⚡","#0369a1","Norse god of thunder, brother of Loki. Lost home, family and hammer, kept fighting.","Alive, cosmic","Avenger; Loki’s brother; Guardians connection."],
-["Hulk / Bruce Banner","good","💚","#15803d","Scientist whose anger becomes a giant green powerhouse. Later merged brain + brawn.","Alive","Avenger; created time-travel/Snap solution with Tony."],
-["Black Widow / Natasha Romanoff","good","🕷️","#111827","Spy and assassin turned hero. Gave her life for the Soul Stone.","Dead (Endgame)","Yelena is her sister; Clint was her closest friend."],
-["Hawkeye / Clint Barton","good","🏹","#6d28d9","Master archer, no superpowers, family man. Trained Kate Bishop.","Alive, semi-retired","Natasha’s partner; Young Avengers link."],
-["Loki","anti","🐍","#166534","God of mischief, Thor’s adopted brother, former villain. Became guardian of the multiverse.","Alive, beyond time","TVA; holds timelines together."],
-["Doctor Strange","good","🌀","#7c2d12","Surgeon turned sorcerer. Guards Earth from magical/multiverse threats.","Alive","Incursions; Wanda and Spider-Man storylines."],
-["Spider-Man / Peter Parker","good","🕷️","#dc2626","Queens teenager, bitten by radioactive spider. World forgot who he is after a spell.","Alive, anonymous","Stark protégé; multiverse cracked around him."],
-["Black Panther / Shuri","good","🐆","#111827","Wakandan genius princess who became Black Panther after T’Challa’s death.","Alive, Wakanda leader","Wakanda tech; Namor conflict."],
-["Captain Marvel / Carol Danvers","good","🌟","#b45309","Air Force pilot given cosmic power. One of the strongest heroes, mostly off-world.","Alive, cosmic","Fury’s ally; Monica/Kamala team-up."],
-["Ant-Man / Scott Lang","good","🐜","#991b1b","Thief turned hero who shrinks/grows. His Quantum Realm trips exposed Kang.","Alive","Cassie is his daughter; Kang warning."],
-["Scarlet Witch / Wanda Maximoff","anti","🔴","#9f1239","Reality-warping witch. Grief made her a villain in Multiverse of Madness.","Presumed dead","Vision, Billy/Tommy; Strange opponent."],
-["Captain America / Sam Wilson","good","🦅","#2563eb","Former Falcon, chosen by Steve. Leads as Captain America without super-serum.","Alive, active","Bucky partner; may lead true Avengers."],
-["Bucky Barnes / Winter Soldier","anti","🦾","#374151","Steve’s friend, brainwashed assassin, now hero seeking redemption.","Alive","New Avengers; Sam’s partner."],
-["Yelena Belova","anti","🟡","#a16207","Black Widow-trained assassin, Natasha’s sister, dry humour, lethal.","Alive","Thunderbolts/New Avengers core."],
-["Sentry / Bob","anti","☀️","#ca8a04","Immensely powerful man with a dark side, the Void. Hero and threat in one body.","Alive, unstable","Thunderbolts/New Avengers weapon."],
-["Reed Richards + Fantastic Four","team","4️⃣","#0ea5e9","Reed (stretch genius), Sue (invisible/force fields), Johnny (fire), Ben (rock strength). Marvel’s first family.","Arriving from another Earth","Doom is Reed’s rival; Franklin Richards key."],
-["Professor X + Magneto / X-Men","team","🧬","#4c1d95","Mutant leaders: Xavier believes in coexistence, Magneto in mutant survival at any cost.","Entering MCU","Separate universe merging; huge power bloc."],
-["Doctor Doom / Victor von Doom","bad","🎭","#14532d","Scientist-sorcerer ruler of Latveria. Believes only Doom can save reality.","Incoming main villain","Reed’s rival; RDJ casting; multiverse endgame."]
-];
-const box=document.getElementById('cards');
-box.innerHTML=C.map(c=>`<article class="card person" data-cat="${c[1]}"><div class="avatar" style="background:${c[3]}">${c[2]}</div><span class="badge ${c[1]}">${c[1]==='anti'?'Antihero / complicated':c[1]}</span><h3>${c[0]}</h3><p>${c[4]}</p><p class="status">${c[5]}</p><p class="meta"><b>Connection:</b> ${c[6]}</p></article>`).join('');
-document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.person').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.cat!==f));});
-</script></body></html>
+
+<footer class="footer">
+  <p><b>Unofficial fan guide.</b> Not affiliated with, endorsed or sponsored by Marvel, Disney or Sony. Character and title names belong to their owners. All summaries are original writing, and no official images, logos or artwork are used.</p>
+  <p>Doomsday facts are limited to what was publicly announced (release dates, directors, announced cast, official synopsis) as of 16 December 2026. Your watch progress is stored only in this browser.</p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 32 32">
+    <path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M16 8v8l5 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+</body>
+</html>
