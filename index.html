@@ -3,15 +3,31 @@
 <title>Avengers: 5-Minute Catch-Up Before Doomsday</title>
 <meta name="description" content="A simple, unofficial fan guide to the MCU story, heroes, villains and connections before Avengers: Doomsday.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#070b18;color:#eef2ff;line-height:1.55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#070b18;color:#eef2ff;line-height:1.55}
 a{color:#8ecbff}.wrap{max-width:1120px;margin:auto;padding:20px}
-.hero{padding:56px 22px;border-radius:28px;background:radial-gradient(700px 320px at 20% 0,#7c2d12,transparent),radial-gradient(700px 360px at 90% 10%,#1d4ed8,transparent),linear-gradient(135deg,#111827,#1e1b4b);border:1px solid #ffffff22;text-align:center}
+.hero{position:relative;overflow:hidden;padding:56px 22px;border-radius:28px;background:linear-gradient(135deg,#111827,#1e1b4b);border:1px solid #ffffff22;text-align:center}
+.hero:before{content:"";position:absolute;inset:-25%;background:radial-gradient(700px 320px at 20% 0,rgba(124,45,18,.75),transparent 60%),radial-gradient(700px 360px at 90% 10%,rgba(29,78,216,.65),transparent 60%),radial-gradient(560px 300px at 55% 95%,rgba(124,58,237,.4),transparent 60%);animation:cosmosA 26s ease-in-out infinite alternate;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:-25%;background-image:radial-gradient(1.5px 1.5px at 12% 28%,#ffffffcc,transparent),radial-gradient(1px 1px at 32% 12%,#ffffff99,transparent),radial-gradient(1.5px 1.5px at 58% 22%,#ffffffb3,transparent),radial-gradient(1px 1px at 78% 8%,#ffffff80,transparent),radial-gradient(1px 1px at 88% 38%,#ffffff99,transparent),radial-gradient(1.5px 1.5px at 45% 48%,#ffffff80,transparent),radial-gradient(1px 1px at 8% 62%,#ffffff99,transparent),radial-gradient(1px 1px at 68% 70%,#ffffff80,transparent),radial-gradient(1.5px 1.5px at 25% 82%,#ffffffb3,transparent),radial-gradient(1px 1px at 82% 88%,#ffffff99,transparent),radial-gradient(1px 1px at 50% 6%,#ffffffb3,transparent),radial-gradient(1px 1px at 95% 65%,#ffffff80,transparent);animation:cosmosB 44s ease-in-out infinite alternate;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+@keyframes cosmosA{from{transform:translate3d(-2.5%,-1.5%,0) scale(1)}to{transform:translate3d(2.5%,1.5%,0) scale(1.06)}}
+@keyframes cosmosB{from{transform:translate3d(1.5%,1%,0)}to{transform:translate3d(-1.5%,-1%,0)}}
 .hero h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.02;margin:.2em 0;text-transform:uppercase;letter-spacing:.02em}
 .hero p{max-width:760px;margin:auto;color:#dbeafe;font-size:1.08rem}.pill{display:inline-block;padding:6px 12px;border:1px solid #facc15;color:#fde68a;border-radius:999px;font-weight:700;letter-spacing:.08em;font-size:.8rem}
+.cta{display:inline-block;margin-top:16px;background:#dc2626;color:#fff;padding:12px 24px;border-radius:999px;font-weight:800;text-decoration:none;letter-spacing:.02em}
+.cta:hover{background:#ef4444}
 section{margin:34px 0}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 14px}h3{margin:.2em 0}
 .card,.panel{background:#111827;border:1px solid #ffffff1f;border-radius:20px;padding:20px;box-shadow:0 12px 30px #0006}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.phase{border-top:5px solid #f59e0b}.phase:nth-child(2){border-color:#38bdf8}.phase:nth-child(3){border-color:#a78bfa}.phase:nth-child(4){border-color:#ef4444}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tl:before{content:"";position:absolute;top:6px;left:2%;right:2%;height:3px;border-radius:2px;background:linear-gradient(90deg,#f59e0b 25%,#38bdf8 25% 50%,#a78bfa 50% 75%,#ef4444 75%)}
+.tl-item{position:relative;padding-top:28px}
+.tl-item:before{content:"";position:absolute;top:0;left:50%;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:#f59e0b;box-shadow:0 0 0 4px #070b18;z-index:1}
+.tl-item:nth-child(2):before{background:#38bdf8}.tl-item:nth-child(3):before{background:#a78bfa}.tl-item:nth-child(4):before{background:#ef4444}
+.js .tl:before{transform:scaleX(0);transform-origin:left center;transition:transform 1.3s cubic-bezier(.22,.61,.36,1) .1s}
+.js .tl.drawn:before{transform:scaleX(1)}
+.js .tl-item{opacity:0;transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
+.js .tl.drawn .tl-item{opacity:1;transform:none}
+.js .tl.drawn .tl-item:nth-child(1){transition-delay:.25s}.js .tl.drawn .tl-item:nth-child(2){transition-delay:.55s}.js .tl.drawn .tl-item:nth-child(3){transition-delay:.85s}.js .tl.drawn .tl-item:nth-child(4){transition-delay:1.15s}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}button{cursor:pointer;border:1px solid #ffffff33;background:#1f2937;color:white;padding:10px 16px;border-radius:999px;font-weight:700}button.active{background:#dc2626;border-color:#dc2626}
 .avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:2rem;font-weight:900;color:white;margin-bottom:12px;border:3px solid #ffffff55}
 .badge{display:inline-block;font-size:.72rem;font-weight:900;letter-spacing:.07em;padding:4px 9px;border-radius:999px;text-transform:uppercase}.good{background:#14532d;color:#bbf7d0}.bad{background:#7f1d1d;color:#fecaca}.anti{background:#713f12;color:#fde68a}.team{background:#1e3a8a;color:#bfdbfe}
@@ -19,13 +35,22 @@ section{margin:34px 0}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 14px}h3{m
 .map{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.node{position:relative}.node:before{content:"↔";position:absolute;right:16px;top:12px;color:#facc15;font-size:1.4rem}
 ol,ul{padding-left:1.25rem}.glossary dt{font-weight:900;color:#fde68a;margin-top:12px}.glossary dd{margin:2px 0 0;color:#dbeafe}
 footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px solid #dc2626;background:#450a0a}
-@media(max-width:640px){.wrap{padding:12px}.hero{padding:38px 16px}.card,.panel{padding:16px}}
+@media(max-width:640px){.wrap{padding:12px}.hero{padding:38px 16px}.card,.panel{padding:16px}
+.tl{display:block;padding-left:30px}
+.tl:before{top:4px;bottom:4px;left:6px;right:auto;width:3px;height:auto;background:linear-gradient(180deg,#f59e0b 25%,#38bdf8 25% 50%,#a78bfa 50% 75%,#ef4444 75%)}
+.js .tl:before{transform:scaleY(0);transform-origin:center top}
+.js .tl.drawn:before{transform:scaleY(1)}
+.tl-item{padding-top:0;margin:0 0 18px}
+.tl-item:before{left:-29px;top:5px;margin-left:0}
+.tl-item:last-child{margin-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero:before,.hero:after{animation:none}.js .tl:before{transition:none;transform:none}.js .tl-item{transition:none;opacity:1;transform:none}}
 </style></head><body><main class="wrap">
-<header class="hero"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute Catch-Up<br>Before Doomsday</h1>
+<header class="hero"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute <span style="white-space:nowrap">Catch-Up</span><br>Before Doomsday</h1>
 <p>Never watched Marvel, or forgot everything after <b>Endgame</b>? Start here. Simple story, who is good, who is bad, who is connected to whom — and why Doctor Doom is the next big problem.</p>
-<p><b>Avengers: Doomsday</b> is the next Avengers film, scheduled for <b>December 2026</b>.</p></header>
+<p><b>Avengers: Doomsday</b> is the next Avengers film, scheduled for <b>December 2026</b>.</p>
+<p><a class="cta" href="#recap">Start the 60-second recap ↓</a></p></header>
 
-<section><h2>⏱️ The whole story in 60 seconds</h2><div class="panel">
+<section id="recap"><h2>⏱️ The whole story in 60 seconds</h2><div class="panel">
 <p><b>1. Heroes assemble.</b> Billionaire inventor Tony Stark / Iron Man, super-soldier Steve Rogers / Captain America, god Thor, scientist Hulk, spy Black Widow and archer Hawkeye form the Avengers to protect Earth.</p>
 <p><b>2. Thanos wins — then loses.</b> Alien warlord Thanos collects six Infinity Stones and snaps away half of all life. Five years later the Avengers undo it, but Tony Stark and Natasha Romanoff die saving everyone. Steve Rogers grows old and passes his shield to Sam Wilson.</p>
 <p><b>3. The universe breaks open.</b> Time travel, magic and experiments crack reality into a <b>multiverse</b>: many parallel universes, each with different versions (“variants”) of people.</p>
@@ -33,11 +58,11 @@ footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px sol
 <p><b>5. Doom is coming.</b> The next threat is Victor von Doom / Doctor Doom — a genius ruler and sorcerer from another universe. The Fantastic Four and X-Men are entering the main story, so worlds are about to collide.</p>
 </div></section>
 
-<section><h2>🗺️ Timeline: four chapters</h2><div class="timeline">
-<article class="card phase"><h3>1. Infinity Saga</h3><p class="meta"><b>Iron Man → Avengers: Endgame</b></p><p>Heroes are introduced, team up, fight Loki, Ultron and finally Thanos. The Infinity Stones are the prize.</p></article>
-<article class="card phase"><h3>2. Endgame turning point</h3><p class="meta"><b>The old era ends</b></p><p>Thanos is defeated. Iron Man and Black Widow die. Captain America retires. Earth is saved, but the Avengers as one family are gone.</p></article>
-<article class="card phase"><h3>3. Multiverse Saga</h3><p class="meta"><b>Loki, WandaVision, No Way Home, Doctor Strange 2, Ant-Man 3, Deadpool &amp; Wolverine…</b></p><p>Parallel universes, variants, the TVA time-police, Kang the Conqueror, and incursions — universes crashing into each other.</p></article>
-<article class="card phase"><h3>4. Doomsday setup</h3><p class="meta"><b>Fantastic Four + Thunderbolts* / New Avengers → Doomsday</b></p><p>The Fantastic Four arrive from another Earth. A government-backed “New Avengers” team forms. Doom steps into the centre.</p></article>
+<section><h2>🗺️ Timeline: four chapters</h2><div class="tl" id="tl">
+<article class="card tl-item"><h3>1. Infinity Saga</h3><p class="meta"><b>Iron Man → Avengers: Endgame</b></p><p>Heroes are introduced, team up, fight Loki, Ultron and finally Thanos. The Infinity Stones are the prize.</p></article>
+<article class="card tl-item"><h3>2. Endgame turning point</h3><p class="meta"><b>The old era ends</b></p><p>Thanos is defeated. Iron Man and Black Widow die. Captain America retires. Earth is saved, but the Avengers as one family are gone.</p></article>
+<article class="card tl-item"><h3>3. Multiverse Saga</h3><p class="meta"><b>Loki, WandaVision, No Way Home, Doctor Strange 2, Ant-Man 3, Deadpool &amp; Wolverine…</b></p><p>Parallel universes, variants, the TVA time-police, Kang the Conqueror, and incursions — universes crashing into each other.</p></article>
+<article class="card tl-item"><h3>4. Doomsday setup</h3><p class="meta"><b>Fantastic Four + Thunderbolts* / New Avengers → Doomsday</b></p><p>The Fantastic Four arrive from another Earth. A government-backed “New Avengers” team forms. Doom steps into the centre.</p></article>
 </div></section>
 
 <section><h2>🦸 Character cards</h2><p class="meta">Tap a filter. Avatars are original emoji/initial icons — no Marvel photos used.</p>
@@ -79,6 +104,8 @@ footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px sol
 <footer>Unofficial fan guide for education/discussion. Not affiliated with Marvel, Disney or Sony. Character names belong to their respective owners. No copyrighted images are used; avatars are emoji/initials. Story summary accurate in broad terms to the MCU as of Dec 2026; unreleased-film details may change.</footer>
 </main>
 <script>
+document.documentElement.classList.add('js');
+(function(){var tl=document.getElementById('tl');if(!tl)return;if(!('IntersectionObserver' in window)){tl.classList.add('drawn');return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tl.classList.add('drawn');io.disconnect()}})},{threshold:.25});io.observe(tl)})();
 const C=[
 ["Iron Man / Tony Stark","good","🦾","#b91c1c","Genius billionaire who built powered armour and founded the Avengers era. Sacrificed himself to defeat Thanos.","Dead (Endgame)","Mentor to Spider-Man; RDJ now returns as Doom."],
 ["Captain America / Steve Rogers","good","🛡️","#1d4ed8","WWII super-soldier, frozen for decades, moral centre of the Avengers.","Retired / old age","Passed shield to Sam Wilson; Bucky is his oldest friend."],
