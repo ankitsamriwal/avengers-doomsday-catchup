@@ -44,11 +44,64 @@ footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px sol
 .tl-item:before{left:-29px;top:5px;margin-left:0}
 .tl-item:last-child{margin-bottom:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero:before,.hero:after{animation:none}.js .tl:before{transition:none;transform:none}.js .tl-item{transition:none;opacity:1;transform:none}}
+/* Opening reel */
+.hero.hero-with-reel{padding-top:38px;padding-bottom:36px}
+.hero-with-reel h1{font-size:clamp(1.9rem,5.5vw,3.65rem)}
+.hero-with-reel .reel-description{margin:19px auto 0}
+.reel{max-width:680px;margin:24px auto 0;text-align:left;border:1px solid #b6bed632;border-radius:17px;background:#080b15;overflow:hidden;box-shadow:0 8px 28px #0006;color:#eef2ff}
+.reel [hidden]{display:none!important}
+.reel-top{display:flex;gap:6px;align-items:center;justify-content:space-between;padding:6px 10px;background:#0b1020;flex-wrap:wrap}
+.reel-frame{display:grid;position:relative;aspect-ratio:2.5;background:#101d28;overflow:hidden}
+.reel-frame video{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:60% 48%}
+.reel-frame:not(.reel-enhanced) video{z-index:2}
+.reel-overlay{position:relative;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:13px 16px 17px;background:linear-gradient(0deg,#03050b 0%,#03050b66 36%,transparent 67%);pointer-events:none}
+.reel-tag{font-size:.67rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;background:#090c17dc;border:1px solid #f8c68c4d;border-radius:20px;padding:4px 10px;color:#ffdaa9}
+.reel-shot{font-weight:850;line-height:1.1;font-size:clamp(1rem,2.8vw,1.58rem);text-transform:uppercase;letter-spacing:.06em;text-shadow:0 1px 12px #000}
+.reel-progress{display:block;width:100%;height:2px;appearance:none;border:0;background:#1c2233;color:#f29959;border-radius:0}
+.reel-progress::-webkit-progress-bar{background:#1c2233}.reel-progress::-webkit-progress-value{background:#f29959}.reel-progress::-moz-progress-bar{background:#f29959}
+.reel-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:9px 12px}
+.reel-controls,.reel-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
+.reel-control,.reel-links a{font-size:.76rem;line-height:1.25;border-radius:8px;padding:8px 9px;min-height:40px;display:inline-flex;align-items:center;justify-content:center;font-weight:750;text-align:center}
+.reel-control{border:1px solid #aabdff35;background:#1c2438;color:#eef2ff}
+.reel-control:hover,.reel-links a:hover{background:#313850}
+.reel-control.reel-sound{background:#f2b783;color:#20110b;border-color:transparent}.reel-control.reel-sound:hover{background:#ffcb9f}
+.reel-control:focus-visible,.reel-links a:focus-visible{outline:2px solid #f6bc89;outline-offset:2px}
+.reel-links a{color:#c6defb;text-decoration:underline;text-underline-offset:3px;padding-inline:7px}
+@media(max-width:640px){.reel{margin-top:19px}.reel-frame{aspect-ratio:2}.reel-overlay{padding:10px 12px 12px}.reel-bottom{gap:1px 6px;padding:6px 8px}.hero.hero-with-reel{padding-top:26px;padding-bottom:26px}.reel-top{padding:5px 8px}.reel-tag{font-size:.6rem;letter-spacing:.09em;padding-inline:7px}.reel-control,.reel-links a{min-height:44px}.reel-links a{padding-inline:7px}}
+.reel-credit{font-size:.72rem;color:#b9c5da;white-space:nowrap}
+@media(max-width:640px){.reel-credit{padding-left:4px}}
 </style></head><body><main class="wrap">
-<header class="hero"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute <span style="white-space:nowrap">Catch-Up</span><br>Before Doomsday</h1>
-<p>Never watched Marvel, or forgot everything after <b>Endgame</b>? Start here. Simple story, who is good, who is bad, who is connected to whom — and why Doctor Doom is the next big problem.</p>
-<p><b>Avengers: Doomsday</b> is the next Avengers film, scheduled for <b>December 2026</b>.</p>
-<p><a class="cta" href="#recap">Start the 60-second recap ↓</a></p></header>
+<header class="hero hero-with-reel"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute <span style="white-space:nowrap">Catch-Up</span><br>Before Doomsday</h1>
+<p><a class="cta" href="#recap">Start the 60-second recap ↓</a></p>
+
+<div id="opening-reel" class="reel" role="region" aria-label="12-second opening montage">
+  <div class="reel-top">
+    <span class="reel-tag">Opening reel · 12s</span>
+    <div class="reel-controls" hidden>
+      <button class="reel-control reel-sound" type="button">Play with sound</button>
+      <button class="reel-control reel-play" type="button">Play</button>
+    </div>
+  </div>
+  <div class="reel-frame">
+    <video id="reel-video" width="960" height="540" controls muted playsinline preload="metadata" poster="data:image/jpeg;base64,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" aria-label="Original montage of three multiverse scenes with a cinematic instrumental and no dialogue">
+      <source src="opening-montage.mp4" type="video/mp4">
+    </video>
+    <div class="reel-overlay" aria-hidden="true">
+      <span class="reel-shot">The rift opens</span>
+    </div>
+  </div>
+  <progress class="reel-progress" max="12" value="0" hidden aria-label="Montage progress"></progress>
+  <div class="reel-bottom">
+    <span class="reel-credit">Original visuals &amp; score</span>
+    <div class="reel-links" aria-label="Official Avengers media">
+      <a href="https://www.youtube.com/watch?v=irVNGjRFZGk" target="_blank" rel="noopener noreferrer">Official trailer ↗</a>
+      <a href="https://www.youtube.com/watch?v=QtxeJ703w18" target="_blank" rel="noopener noreferrer">Avengers theme ↗</a>
+    </div>
+  </div>
+</div>
+<div class="reel-description"><p>Never watched Marvel, or forgot everything after <b>Endgame</b>? Start here. Simple story, who is good, who is bad, who is connected to whom — and why Doctor Doom is the next big problem.</p>
+<p><b>Avengers: Doomsday</b> is the next Avengers film, scheduled for <b>December 2026</b>.</p></div>
+</header>
 
 <section id="recap"><h2>⏱️ The whole story in 60 seconds</h2><div class="panel">
 <p><b>1. Heroes assemble.</b> Billionaire inventor Tony Stark / Iron Man, super-soldier Steve Rogers / Captain America, god Thor, scientist Hulk, spy Black Widow and archer Hawkeye form the Avengers to protect Earth.</p>
@@ -131,4 +184,56 @@ const C=[
 const box=document.getElementById('cards');
 box.innerHTML=C.map(c=>`<article class="card person" data-cat="${c[1]}"><div class="avatar" style="background:${c[3]}">${c[2]}</div><span class="badge ${c[1]}">${c[1]==='anti'?'Antihero / complicated':c[1]}</span><h3>${c[0]}</h3><p>${c[4]}</p><p class="status">${c[5]}</p><p class="meta"><b>Connection:</b> ${c[6]}</p></article>`).join('');
 document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.person').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.cat!==f));});
+
+(() => {
+  const reel = document.getElementById('opening-reel');
+  const video = reel.querySelector('video');
+  const sound = reel.querySelector('.reel-sound');
+  const play = reel.querySelector('.reel-play');
+  const shot = reel.querySelector('.reel-shot');
+  const progress = reel.querySelector('progress');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const sync = () => {
+    const playing = !video.paused && !video.ended;
+    play.textContent = playing ? 'Pause' : video.ended ? 'Replay' : 'Play';
+    sound.textContent = playing ? (video.muted ? 'Tap to unmute' : 'Mute') : video.ended ? 'Replay with sound' : 'Play with sound';
+    progress.value = video.currentTime;
+    const label = video.currentTime >= 8 ? 'Worlds collide' : video.currentTime >= 4 ? 'The sky goes dark' : 'The rift opens';
+    if (shot.textContent !== label) shot.textContent = label;
+  };
+  const start = () => {
+    if (video.ended) video.currentTime = 0;
+    video.play().catch(sync);
+    sync();
+  };
+  sound.addEventListener('click', () => {
+    if (!video.paused && !video.ended) video.muted = !video.muted;
+    else { video.muted = false; start(); }
+    sync();
+  });
+  play.addEventListener('click', () => {
+    if (!video.paused && !video.ended) video.pause();
+    else { video.muted = true; start(); }
+    sync();
+  });
+  ['playing', 'pause', 'ended', 'volumechange', 'timeupdate'].forEach(event => video.addEventListener(event, sync));
+  video.addEventListener('error', () => {
+    reel.querySelector('.reel-controls').hidden = true;
+    progress.hidden = true;
+    shot.textContent = 'Opening montage unavailable';
+  });
+  reel.querySelector('.reel-frame').classList.add('reel-enhanced');
+  reel.querySelector('.reel-controls').hidden = false;
+  progress.hidden = false;
+  video.controls = false;
+  video.muted = true;
+  // Keep playback inline and silent on entry. Respect reduced motion and deep links.
+  if (!motion.matches && !window.location.hash) start();
+  motion.addEventListener('change', event => { if (event.matches) video.pause(); });
+  const stopIfOutOfView = new IntersectionObserver(entries => {
+    if (entries.some(entry => !entry.isIntersecting)) video.pause();
+  });
+  stopIfOutOfView.observe(video);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) video.pause(); });
+})();
 </script></body></html>
