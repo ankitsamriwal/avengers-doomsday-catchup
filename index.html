@@ -13,7 +13,6 @@ a{color:#8ecbff}.wrap{max-width:1120px;margin:auto;padding:20px}
 @keyframes cosmosB{from{transform:translate3d(1.5%,1%,0)}to{transform:translate3d(-1.5%,-1%,0)}}
 .hero h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.02;margin:.2em 0;text-transform:uppercase;letter-spacing:.02em}
 .hero p{max-width:760px;margin:auto;color:#dbeafe;font-size:1.08rem}.pill{display:inline-block;padding:6px 12px;border:1px solid #facc15;color:#fde68a;border-radius:999px;font-weight:700;letter-spacing:.08em;font-size:.8rem}
-.cd{margin-top:14px;background:#dc2626;border-color:#f87171;color:#fff;font-size:.9rem}
 .cta{display:inline-block;margin-top:16px;background:#dc2626;color:#fff;padding:12px 24px;border-radius:999px;font-weight:800;text-decoration:none;letter-spacing:.02em}
 .cta:hover{background:#ef4444}
 section{margin:34px 0}h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:0 0 14px}h3{margin:.2em 0}
@@ -46,10 +45,9 @@ footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px sol
 .tl-item:last-child{margin-bottom:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero:before,.hero:after{animation:none}.js .tl:before{transition:none;transform:none}.js .tl-item{transition:none;opacity:1;transform:none}}
 </style></head><body><main class="wrap">
-<header class="hero"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute Catch-Up<br>Before Doomsday</h1>
+<header class="hero"><span class="pill">UNOFFICIAL FAN GUIDE • 5-MINUTE READ</span><h1>Avengers:<br>5-Minute <span style="white-space:nowrap">Catch-Up</span><br>Before Doomsday</h1>
 <p>Never watched Marvel, or forgot everything after <b>Endgame</b>? Start here. Simple story, who is good, who is bad, who is connected to whom — and why Doctor Doom is the next big problem.</p>
 <p><b>Avengers: Doomsday</b> is the next Avengers film, scheduled for <b>December 2026</b>.</p>
-<p><span class="pill cd" id="cd">Doomsday • December 18, 2026</span></p>
 <p><a class="cta" href="#recap">Start the 60-second recap ↓</a></p></header>
 
 <section id="recap"><h2>⏱️ The whole story in 60 seconds</h2><div class="panel">
@@ -107,7 +105,6 @@ footer{color:#94a3b8;font-size:.9rem;padding:30px 0}.callout{border-left:6px sol
 </main>
 <script>
 document.documentElement.classList.add('js');
-(function(){var el=document.getElementById('cd');if(!el)return;var target=new Date('2026-12-18T00:00:00');function pad(n){return String(n).padStart(2,'0')}function tick(){var d=target-new Date();if(d<=0){el.textContent='Doomsday is here';return}var s=Math.floor(d/1000);el.textContent='Doomsday in '+Math.floor(s/86400)+'d '+pad(Math.floor(s%86400/3600))+'h '+pad(Math.floor(s%3600/60))+'m '+pad(s%60)+'s'}tick();setInterval(tick,1000)})();
 (function(){var tl=document.getElementById('tl');if(!tl)return;if(!('IntersectionObserver' in window)){tl.classList.add('drawn');return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tl.classList.add('drawn');io.disconnect()}})},{threshold:.25});io.observe(tl)})();
 const C=[
 ["Iron Man / Tony Stark","good","🦾","#b91c1c","Genius billionaire who built powered armour and founded the Avengers era. Sacrificed himself to defeat Thanos.","Dead (Endgame)","Mentor to Spider-Man; RDJ now returns as Doom."],
